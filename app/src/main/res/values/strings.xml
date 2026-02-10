@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FoodCraft</string>
+    <string-array name="food_preference">
+        <item>Veg</item>
+        <item>Non-Veg</item>
+    </string-array>
+</resources>
